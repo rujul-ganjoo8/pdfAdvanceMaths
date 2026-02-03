@@ -111,5 +111,3 @@ This project demonstrates:
 - Data visualization techniques
 
 ---
-**Roll Number**: 102317200  
-**Date**: February 2026
